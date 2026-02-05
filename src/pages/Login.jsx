@@ -1,0 +1,1 @@
+<div className='section'><h2>Login</h2><p>Login optional. Dashboard is public.</p></div>
